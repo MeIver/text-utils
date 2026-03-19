@@ -1,0 +1,18 @@
+[project]
+name = "text-utils"
+version = "0.1.0"
+description = "文本处理实用工具，支持统计、搜索和替换功能"
+authors = [
+  { name="Text Utils Team", email="text-utils@example.com" }
+]
+requires-python = ">=3.8"
+dependencies = [
+  "typer>=0.9.0",
+  "rich>=13.0.0",
+]
+
+[project.scripts]
+text-utils = "text_utils:app"
+
+[tool.setuptools]
+py-modules = ["text_utils"]
