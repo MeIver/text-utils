@@ -1,0 +1,2 @@
+[console_scripts]
+text-utils = text_utils:app
