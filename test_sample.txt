@@ -1,0 +1,6 @@
+Hello World
+This is a sample text file.
+It contains multiple lines.
+Hello again!
+Testing the text-utils tool.
+Hello World appears multiple times.
