@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: text-utils
+Version: 0.1.0
+Summary: 文本处理实用工具，支持统计、搜索和替换功能
+Author-email: Text Utils Team <text-utils@example.com>
+Requires-Python: >=3.8
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
